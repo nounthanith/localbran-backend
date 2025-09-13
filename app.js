@@ -12,8 +12,11 @@ app.use(cookieParser());
 
 app.use(
   cors({
-    origin: process.env.FRONTEND_URL,
-    origin: process.env.LOCAL_URL,
+    origin: [
+      "http://localhost:5173",  
+      "https://localbran-backend.onrender.com",  
+      "https://localbrand-frontend.vercel.app"   
+    ],
     methods: "GET,POST,PUT,DELETE",
     credentials: true,
   })
